@@ -6648,6 +6648,7 @@ compile_test() {
             # drm_display_mode") in linux-next, expected in v6.15.
             #
             CODE="
+            #pragma GCC diagnostic error \"-Wincompatible-pointer-types\"
             #include <drm/drm_atomic_helper.h>
 
             static int conftest_drm_connector_mode_valid(struct drm_connector *connector,
